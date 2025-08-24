@@ -1,0 +1,22 @@
+{
+    "name": "SuperBitV2",
+    "version": "1.0.0",
+    "description": "STEAMDIY - Tarjeta de expansión v2 para micro:bit",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "neopixel": "github:lzty634158/pxt-neopixel",
+        "microphone": "*"
+    },
+    "files": [
+        "README.md",
+        "main.ts",
+        "_locales/zh-cn/SuperBitV2-strings.json",
+        "_locales/zh-tw/SuperBitV2-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "preferredEditor": "tsprj"
+}
